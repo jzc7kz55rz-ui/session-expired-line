@@ -1,3 +1,4 @@
+"""Write one original line: the 'session expired' notice, made funny and painful."""
 import os
 
 ENTRY = 'Your session has expired. Somewhere between your password and this page, you became a stranger — please log in again so we can pretend this never happened.'
